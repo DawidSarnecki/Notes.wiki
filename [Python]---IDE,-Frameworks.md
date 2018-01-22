@@ -1,9 +1,9 @@
-## Python IDE
-* Pycharm
-* Jypyter/IPython
-* Rodeo
+**Python IDE**
+* [Jupyter](http://jupyter.org/) open source
+* [Rodeo](https://www.yhat.com/products/rodeo/) open source, tutorial
+* [PyCharm](https://www.jetbrains.com/pycharm/) commerce
 
-## Kivy Frameork for Python
+**[Kivy Frameork for Python](https://kivy.org/#gallery)**
 * WIN/macOS/Linux/Android/iOS/Raspberry Pi
 * MIT license 
 * allows create apps supported multi-touch, 
