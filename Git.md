@@ -1,8 +1,8 @@
 **Beginning of work with repository.**  
-1.step
+<p>Step 1: Creating local repository on the machine.</p>
 <pre>
 <code>
-echo "# <name>" >> README.md
+echo "# <Name>" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
@@ -10,8 +10,7 @@ git remote add origin https://github.com/DawidSarnecki/<Name>.git
 git push -u origin master
 </code>
 </pre>
-
-2.step
+<p>Step 2: Commiting our changes.</p>
 <pre>
 <code>
 git add .
