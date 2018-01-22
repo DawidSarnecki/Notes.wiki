@@ -1,5 +1,7 @@
 ### Courses
-* CEH Exam Certified Ethical Hacker
+* [English for programmer](http://shebang.pl/jezykiobce/angielski-dla-programisty)
+* [Programming in C#  (70-483)](https://www.microsoft.com/en-us/learning/exam-70-483.aspx)
+* [CEH Exam Certified Ethical Hacker](https://securitum.pl/szkolenia/szkolenie-przygotowujace-do-egzaminu-ceh-certified-ethical-hacker/)
 * bnsit.pl
 * bottega.com.pl
 * www.secutirum.pl
