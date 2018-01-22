@@ -27,10 +27,10 @@
 
 ### Free game resurces
 places for free games elements:
-OpneGameArt.org
-openclipart.org
-kenne.nl
-Iconfinder.com
-Flatic.com
-sounimage.org
-souncloud.com
+* OpneGameArt.org
+* openclipart.org
+* kenne.nl
+* Iconfinder.com
+* Flatic.com
+* sounimage.org
+* souncloud.com
