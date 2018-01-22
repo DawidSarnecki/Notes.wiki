@@ -1,9 +1,10 @@
-Mikado Method
-> There are four basic and well-known concepts that summarize the "process" of the Mikado Method: 
->1. Set a goal, 
->1. Experiments, 
->1. Visualization
->1. Undo.  
+### Mikado Method
+There are four basic and well-known concepts that summarize the "process" of the Mikado Method: 
+1. **Set a goal** (for instance: move a class to another project)
+1. **Experiments** (use experiments to change the code so that you can see what parts of the system that breaks.)
+1. **Visualization** (write down the goal and the prerequisites to that goal).
+1. **Undo** (undo your breaking changes and try next prerequisite)
+
 These concepts, when used together in the Mikado context, create the core of the method itself.
 
 Links and source:  [here](https://github.com/DawidSarnecki/Notes/wiki/Links-%7C-Books-%7C-Courses)
