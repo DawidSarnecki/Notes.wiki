@@ -31,7 +31,7 @@ social compilation services
 * compilation of code with given params instead of executing
 * view asembler code
 * view for links between asembler and source code
-* to check the myth - > access to memory throw pointer is the same time like throw index
+* to check the myth - > access to memory by pointer is the same time like by index
 
 ***
 
