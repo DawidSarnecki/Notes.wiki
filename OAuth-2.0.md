@@ -28,7 +28,8 @@ Flow
 Problmes using webview with mobile apps:
 * many cookies
 * no isolation
-* step behind - a lock sign on adres bar
+* step behind - a lock sign on adres bar  
+
 Solutions:
 * Custom Tabs
 * own URI
