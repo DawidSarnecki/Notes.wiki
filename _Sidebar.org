@@ -1,6 +1,5 @@
-1. [test1](https://github.com/DawidSarnecki/Notes/wiki/Test1)
-
- * test[[https://github.com/DawidSarnecki/Notes/wiki/Test1][test]]
+1. [[https://github.com/DawidSarnecki/Notes/wiki/Test1][test]]
+ * test
  * test
  * test
  * test
