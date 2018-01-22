@@ -19,7 +19,7 @@ git push -u origin master
 <code>
 git add .
 git commit -m "GIT first steps"
-git push origin <your-branch>
+git push origin [my-branch]
 </code>
 </pre>  
 ***
@@ -36,15 +36,15 @@ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
 <pre>
 <code>
 git remote add origin https://github.com/DawidSarnecki/Notes.git
-git push -u origin master
+git push -u origin [my-branch]
 </code>
 </pre>
 ***
 
 **Undo changes after "git add" and before "commit"**  
+<pre>
 <code>
-git reset <file_name.test>  
+git reset [myFilePath.txt]
 </code>
+</pre>
 _After execute this command I can delete this pointered file from source._
-
-
