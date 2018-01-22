@@ -24,3 +24,13 @@
 * [What is the Mikado Method?](http://www.methodsandtools.com/archive/mikado.php)
 
 ***
+
+### Free game resurces
+places for free games elements:
+OpneGameArt.org
+openclipart.org
+kenne.nl
+Iconfinder.com
+Flatic.com
+sounimage.org
+souncloud.com
