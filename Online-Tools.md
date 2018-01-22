@@ -5,6 +5,9 @@
 
 ## Compilators
 social compilation services
+* no environment configuration
+* no special machine with big efficiency
+
 ### [wandbox](https://wandbox.org/)
 * readable and clean code
 * 32 language
