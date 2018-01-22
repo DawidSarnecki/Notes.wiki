@@ -8,17 +8,15 @@ There are four basic and well-known concepts that summarize the "process" of the
 These concepts, when used together in the Mikado context, create the core of the method itself.   
 Original visualisation graph from [Mikado Method Discoverers](http://mikadomethod.info/) below:
 ![Mikado graph](http://mikadomethod.info/graph_from_book.png)  
-
-Links and source:  [here](https://github.com/DawidSarnecki/Notes/wiki/Links-%7C-Books-%7C-Courses)
-
+[Links and source here](https://github.com/DawidSarnecki/Notes/wiki/Links-%7C-Books-%7C-Courses)
 ***
-### Important Rule
-**Code Refactoring != Code Scatterring **  
+### Don't scatter the code.  
+
+Remember: **Code Refactoring != Code Scatterring**  
 Resources of good callback:
 * Unit Tests (if exist 🥇 ) 
 * Compilation line by line
 * Static analysis using IDE
-* Second pair of eyes
+* Second pair of eyes  
 
-source: Programista 10/2016
-
+_source: Programista 10/2016_  
