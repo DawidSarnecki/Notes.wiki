@@ -1,4 +1,4 @@
-1. [[https://github.com/DawidSarnecki/Notes/wiki/Test1][Test1]]
+1. [test1](https://github.com/DawidSarnecki/Notes/wiki/Test1)
 * test
 * test
 * test
