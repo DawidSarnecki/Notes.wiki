@@ -1,10 +1,10 @@
-### const
+### const [compile-time]
 > a constant can only be given a value at its declaration and cannot have that value changed anywhere else. 
 
-### readonly
+### readonly [run-time]
 > readonly variable can have different values for different constructors in the same class.
 
-### static
+### static [run-time]
 > static member (variable, method, etc) belongs to the type of an object rather than to an instance of that type. 
 
 ### Important
